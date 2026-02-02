@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="sophiaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8b4b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a5a9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="400" fill="#fafafa"/>
+  
+  <circle cx="200" cy="180" r="120" fill="url(#sophiaGrad)"/>
+  
+  <g transform="translate(200, 180)">
+    <!-- Hair (long, dark) -->
+    <ellipse cx="0" cy="-60" rx="50" ry="45" fill="#2c1810"/>
+    <ellipse cx="-35" cy="-20" rx="20" ry="60" fill="#2c1810"/>
+    <ellipse cx="35" cy="-20" rx="20" ry="60" fill="#2c1810"/>
+    
+    <!-- Face -->
+    <ellipse cx="0" cy="-25" rx="38" ry="45" fill="#f5e6d3"/>
+    
+    <!-- Eyes -->
+    <ellipse cx="-12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    <ellipse cx="12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    
+    <!-- Eyelashes -->
+    <path d="M -18 -27 L -20 -30" stroke="#2c1810" stroke-width="1.5"/>
+    <path d="M -12 -28 L -12 -31" stroke="#2c1810" stroke-width="1.5"/>
+    <path d="M -6 -28 L -6 -31" stroke="#2c1810" stroke-width="1.5"/>
+    <path d="M 6 -28 L 6 -31" stroke="#2c1810" stroke-width="1.5"/>
+    <path d="M 12 -28 L 12 -31" stroke="#2c1810" stroke-width="1.5"/>
+    <path d="M 18 -27 L 20 -30" stroke="#2c1810" stroke-width="1.5"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -22 -35 Q -12 -38 0 -35" stroke="#2c1810" stroke-width="2" fill="none"/>
+    <path d="M 0 -35 Q 12 -38 22 -35" stroke="#2c1810" stroke-width="2" fill="none"/>
+    
+    <!-- Nose -->
+    <path d="M 0 -20 L 0 -8 L 4 -6" stroke="#e8d5c4" stroke-width="2" fill="none"/>
+    
+    <!-- Lips -->
+    <path d="M -10 2 Q 0 6 10 2" fill="#c45c5c"/>
+    
+    <!-- Professional outfit -->
+    <path d="M -55 60 Q 0 75 55 60 L 55 120 Q 0 135 -55 120 Z" fill="#8b7355"/>
+    <path d="M -15 60 L 0 90 L 15 60" fill="#f5e6d3"/>
+    
+    <!-- Small earring -->
+    <circle cx="-35" cy="-15" r="4" fill="#ffd700"/>
+    <circle cx="35" cy="-15" r="4" fill="#ffd700"/>
+  </g>
+  
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="600" fill="#2c3e50">Sophia</text>
+  <text x="200" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#7f8c8d">Research & Documentation</text>
+</svg>

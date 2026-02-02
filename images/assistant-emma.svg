@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="emmaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#b5e7a0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#95c47e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="400" fill="#fafafa"/>
+  
+  <circle cx="200" cy="180" r="120" fill="url(#emmaGrad)"/>
+  
+  <g transform="translate(200, 180)">
+    <!-- Hair (red, medium length) -->
+    <ellipse cx="0" cy="-55" rx="48" ry="42" fill="#c94c4c"/>
+    <ellipse cx="-35" cy="-20" rx="20" ry="50" fill="#c94c4c"/>
+    <ellipse cx="35" cy="-20" rx="20" ry="45" fill="#c94c4c"/>
+    
+    <!-- Face -->
+    <ellipse cx="0" cy="-25" rx="38" ry="45" fill="#ffe4d0"/>
+    
+    <!-- Eyes -->
+    <ellipse cx="-12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    <ellipse cx="12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    
+    <!-- Freckles -->
+    <circle cx="-20" cy="-10" r="1.5" fill="#e8b4b8"/>
+    <circle cx="-10" cy="-5" r="1.5" fill="#e8b4b8"/>
+    <circle cx="10" cy="-5" r="1.5" fill="#e8b4b8"/>
+    <circle cx="20" cy="-10" r="1.5" fill="#e8b4b8"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -20 -32 Q -12 -35 0 -32" stroke="#a03c3c" stroke-width="2" fill="none"/>
+    <path d="M 0 -32 Q 12 -35 20 -32" stroke="#a03c3c" stroke-width="2" fill="none"/>
+    
+    <!-- Nose -->
+    <path d="M 0 -20 L 0 -8 L 3 -6" stroke="#ffd0b0" stroke-width="2" fill="none"/>
+    
+    <!-- Lips -->
+    <path d="M -10 2 Q 0 6 10 2" fill="#e57373"/>
+    
+    <!-- Professional outfit -->
+    <path d="M -55 60 Q 0 75 55 60 L 55 120 Q 0 135 -55 120 Z" fill="#5a7247"/>
+    <path d="M -15 60 L 0 90 L 15 60" fill="#ffe4d0"/>
+    
+    <!-- Delicate necklace -->
+    <path d="M -15 55 Q 0 60 15 55" stroke="#ffd700" stroke-width="1.5" fill="none"/>
+    <circle cx="0" cy="58" r="4" fill="#ffd700"/>
+  </g>
+  
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="600" fill="#2c3e50">Emma</text>
+  <text x="200" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#7f8c8d">Case Management</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="erikGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c3e50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34495e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  
+  <!-- Circle frame -->
+  <circle cx="200" cy="180" r="120" fill="url(#erikGrad)"/>
+  
+  <!-- Silhouette - Professional man -->
+  <g transform="translate(200, 180)">
+    <!-- Head -->
+    <ellipse cx="0" cy="-30" rx="45" ry="55" fill="#e8d5c4"/>
+    
+    <!-- Hair -->
+    <path d="M -40 -50 Q -45 -85 0 -90 Q 45 -85 40 -50" fill="#4a4a4a"/>
+    
+    <!-- Eyes -->
+    <ellipse cx="-15" cy="-30" rx="8" ry="5" fill="#2c3e50"/>
+    <ellipse cx="15" cy="-30" rx="8" ry="5" fill="#2c3e50"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -25 -40 L -5 -38" stroke="#4a4a4a" stroke-width="2"/>
+    <path d="M 5 -38 L 25 -40" stroke="#4a4a4a" stroke-width="2"/>
+    
+    <!-- Nose -->
+    <path d="M 0 -25 L 0 -10 L 5 -8" stroke="#d4c4b0" stroke-width="2" fill="none"/>
+    
+    <!-- Mouth -->
+    <path d="M -12 5 Q 0 12 12 5" stroke="#8b7355" stroke-width="2" fill="none"/>
+    
+    <!-- Suit -->
+    <path d="M -60 60 L -60 120 Q 0 140 60 120 L 60 60" fill="#1a1a2e"/>
+    
+    <!-- Shirt -->
+    <path d="M -20 60 L 0 100 L 20 60" fill="#ffffff"/>
+    
+    <!-- Tie -->
+    <path d="M -5 60 L 0 100 L 5 60 Z" fill="#c0392b"/>
+  </g>
+  
+  <!-- Name -->
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="600" fill="#2c3e50">Erik</text>
+  <text x="200" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7f8c8d">Senior Partner</text>
+</svg>

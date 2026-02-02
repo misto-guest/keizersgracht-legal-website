@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87ceeb;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#b0d4e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5f5dc;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a90a4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2c5f6e;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="buildingGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b7355;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b5344;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="buildingGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9c8b75;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c6b5a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="buildingGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a89078;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#887058;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+  
+  <!-- Clouds -->
+  <g opacity="0.6">
+    <ellipse cx="200" cy="150" rx="80" ry="40" fill="white"/>
+    <ellipse cx="260" cy="140" rx="60" ry="35" fill="white"/>
+    <ellipse cx="320" cy="150" rx="70" ry="40" fill="white"/>
+    
+    <ellipse cx="1500" cy="200" rx="90" ry="45" fill="white"/>
+    <ellipse cx="1570" cy="190" rx="70" ry="40" fill="white"/>
+    <ellipse cx="1640" cy="200" rx="80" ry="45" fill="white"/>
+  </g>
+  
+  <!-- Canal Water -->
+  <rect y="700" width="1920" height="380" fill="url(#waterGrad)"/>
+  
+  <!-- Water reflection -->
+  <g opacity="0.3">
+    <rect y="720" width="1920" height="40" fill="#5a9db0"/>
+    <rect y="770" width="1920" height="30" fill="#4a8da0"/>
+    <rect y="810" width="1920" height="50" fill="#3a7d90"/>
+  </g>
+  
+  <!-- Buildings - Left Side -->
+  <g>
+    <!-- Building 1 -->
+    <rect x="0" y="300" width="250" height="400" fill="url(#buildingGrad1)"/>
+    <rect x="20" y="320" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="100" y="320" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="20" y="420" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="100" y="420" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="20" y="520" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="100" y="520" width="60" height="80" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="180" y="320" width="50" height="280" fill="#3a2c1e"/>
+    
+    <!-- Building 2 -->
+    <rect x="250" y="280" width="220" height="420" fill="url(#buildingGrad2)"/>
+    <rect x="270" y="300" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="340" y="300" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="270" y="390" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="340" y="390" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="270" y="480" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="340" y="480" width="50" height="70" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="410" y="300" width="40" height="400" fill="#4a3c2e"/>
+    
+    <!-- Building 3 -->
+    <rect x="470" y="320" width="280" height="380" fill="url(#buildingGrad3)"/>
+    <rect x="490" y="340" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="560" y="340" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="630" y="340" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="490" y="435" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="560" y="435" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="630" y="435" width="55" height="75" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="700" y="340" width="30" height="360" fill="#5a4c3e"/>
+  </g>
+  
+  <!-- Buildings - Right Side -->
+  <g>
+    <!-- Building 4 -->
+    <rect x="1200" y="290" width="260" height="410" fill="url(#buildingGrad2)"/>
+    <rect x="1220" y="310" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1290" y="310" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1360" y="310" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1220" y="400" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1290" y="400" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1360" y="400" width="55" height="72" fill="#5a4c3e" opacity="0.8"/>
+    <rect x="1430" y="310" width="20" height="390" fill="#4a3c2e"/>
+    
+    <!-- Building 5 -->
+    <rect x="1460" y="310" width="240" height="390" fill="url(#buildingGrad1)"/>
+    <rect x="1480" y="330" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1545" y="330" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1610" y="330" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1480" y="420" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1545" y="420" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1610" y="420" width="52" height="70" fill="#4a3c2e" opacity="0.8"/>
+    <rect x="1670" y="330" width="20" height="370" fill="#3a2c1e"/>
+    
+    <!-- Building 6 -->
+    <rect x="1700" y="330" width="220" height="370" fill="url(#buildingGrad3)"/>
+    <rect x="1720" y="350" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="1785" y="350" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="1850" y="350" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="1720" y="435" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="1785" y="435" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+    <rect x="1850" y="435" width="50" height="68" fill="#6a5c4e" opacity="0.8"/>
+  </g>
+  
+  <!-- Canal Bridge -->
+  <rect x="750" y="650" width="420" height="50" fill="#6b5344"/>
+  <rect x="760" y="655" width="400" height="10" fill="#8b7355"/>
+  <rect x="760" y="685" width="400" height="10" fill="#8b7355"/>
+  
+  <!-- Bridge railings -->
+  <g>
+    <rect x="770" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="820" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="870" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="920" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="970" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="1020" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="1070" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="1120" y="620" width="10" height="30" fill="#4a3c2e"/>
+    <rect x="1170" y="620" width="10" height="30" fill="#4a3c2e"/>
+  </g>
+  
+  <!-- Trees -->
+  <g>
+    <ellipse cx="140" cy="680" rx="35" ry="45" fill="#2d5a27"/>
+    <rect x="135" y="680" width="10" height="30" fill="#5d4e37"/>
+    
+    <ellipse cx="1150" cy="670" rx="40" ry="50" fill="#2d5a27"/>
+    <rect x="1145" y="670" width="10" height="35" fill="#5d4e37"/>
+    
+    <ellipse cx="1800" cy="680" rx="38" ry="48" fill="#2d5a27"/>
+    <rect x="1795" y="680" width="10" height="32" fill="#5d4e37"/>
+  </g>
+  
+  <!-- Boats on canal -->
+  <g>
+    <!-- Boat 1 -->
+    <path d="M 300 850 L 350 850 L 360 870 L 290 870 Z" fill="#8b4513"/>
+    <rect x="320" y="820" width="5" height="30" fill="#654321"/>
+    <polygon points="322,820 322,800 360,820" fill="#c0392b"/>
+    
+    <!-- Boat 2 -->
+    <path d="M 1400 880 L 1470 880 L 1480 900 L 1390 900 Z" fill="#654321"/>
+    <rect x="1425" y="850" width="6" height="30" fill="#8b4513"/>
+    <polygon points="1428,850 1428,825 1470,850" fill="#2980b9"/>
+  </g>
+  
+  <!-- Vignette overlay -->
+  <rect width="1920" height="1080" fill="url(#vignette)" opacity="0.2"/>
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:transparent"/>
+      <stop offset="100%" style="stop-color:black"/>
+    </radialGradient>
+  </defs>
+</svg>

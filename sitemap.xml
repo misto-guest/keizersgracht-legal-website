@@ -102,4 +102,14 @@
         <xhtml:link rel="alternate" hreflang="nl" href="https://keizersgrachtlegal.vercel.app/contact.html?lang=nl"/>
     </url>
     
+    <!-- Careers -->
+    <url>
+        <loc>https://keizersgrachtlegal.vercel.app/careers.html</loc>
+        <lastmod>2026-02-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://keizersgrachtlegal.vercel.app/careers.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://keizersgrachtlegal.vercel.app/careers.html?lang=nl"/>
+    </url>
+    
 </urlset>

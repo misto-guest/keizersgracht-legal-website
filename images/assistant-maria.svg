@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="mariaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a574;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c4956a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="400" fill="#fafafa"/>
+  
+  <circle cx="200" cy="180" r="120" fill="url(#mariaGrad)"/>
+  
+  <g transform="translate(200, 180)">
+    <!-- Hair (curly, dark brown) -->
+    <circle cx="0" cy="-55" r="50" fill="#5d4e37"/>
+    <circle cx="-30" cy="-35" r="20" fill="#5d4e37"/>
+    <circle cx="30" cy="-35" r="20" fill="#5d4e37"/>
+    <circle cx="-40" cy="-15" r="15" fill="#5d4e37"/>
+    <circle cx="40" cy="-15" r="15" fill="#5d4e37"/>
+    
+    <!-- Face -->
+    <ellipse cx="0" cy="-25" rx="35" ry="42" fill="#c68642"/>
+    
+    <!-- Eyes -->
+    <ellipse cx="-12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    <ellipse cx="12" cy="-25" rx="7" ry="4" fill="#1a1a2e"/>
+    
+    <!-- Eyebrows -->
+    <path d="M -20 -32 Q -12 -35 0 -32" stroke="#5d4e37" stroke-width="2" fill="none"/>
+    <path d="M 0 -32 Q 12 -35 20 -32" stroke="#5d4e37" stroke-width="2" fill="none"/>
+    
+    <!-- Nose -->
+    <path d="M 0 -20 L 0 -8 L 4 -6" stroke="#b8763e" stroke-width="2" fill="none"/>
+    
+    <!-- Lips -->
+    <path d="M -10 2 Q 0 6 10 2" fill="#a85757"/>
+    
+    <!-- Professional outfit -->
+    <path d="M -55 60 Q 0 75 55 60 L 55 120 Q 0 135 -55 120 Z" fill="#6b4423"/>
+    <path d="M -15 60 L 0 90 L 15 60" fill="#c68642"/>
+    
+    <!-- Small stud earrings -->
+    <circle cx="-35" cy="-10" r="3" fill="#c0c0c0"/>
+    <circle cx="35" cy="-10" r="3" fill="#c0c0c0"/>
+  </g>
+  
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="600" fill="#2c3e50">Maria</text>
+  <text x="200" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#7f8c8d">Client Communication</text>
+</svg>
