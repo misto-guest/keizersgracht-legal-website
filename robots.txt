@@ -1,0 +1,32 @@
+# robots.txt for Keizersgracht Legal
+# https://keizersgrachtlegal.vercel.app
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://keizersgrachtlegal.vercel.app/sitemap.xml
+
+# Disallow specific paths if any
+# Disallow: /private/
+# Disallow: /admin/
+
+# Crawl delay (optional, respectful crawling)
+Crawl-delay: 1
+
+# Popular search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block unwanted bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Keizersgracht Legal Favicon -->
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#1a1a1a"/>
+  
+  <!-- Gold accent ring -->
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#b8977a" stroke-width="8"/>
+  
+  <!-- Stylized scales of justice -->
+  <g transform="translate(256, 256)">
+    <!-- Pillar -->
+    <rect x="-8" y="-150" width="16" height="300" fill="#f8f6f3"/>
+    
+    <!-- Crossbar -->
+    <rect x="-120" y="-140" width="240" height="12" rx="6" fill="#b8977a"/>
+    
+    <!-- Left scale -->
+    <g transform="translate(-120, -120)">
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#b8977a" stroke-width="6"/>
+      <circle cx="0" cy="20" r="40" fill="none" stroke="#f8f6f3" stroke-width="4"/>
+      <!-- Chain -->
+      <line x1="0" y1="-50" x2="0" y2="-120" stroke="#b8977a" stroke-width="3"/>
+    </g>
+    
+    <!-- Right scale -->
+    <g transform="translate(120, -120)">
+      <circle cx="0" cy="0" r="50" fill="none" stroke="#b8977a" stroke-width="6"/>
+      <circle cx="0" cy="20" r="40" fill="none" stroke="#f8f6f3" stroke-width="4"/>
+      <!-- Chain -->
+      <line x1="0" y1="-50" x2="0" y2="-120" stroke="#b8977a" stroke-width="3"/>
+    </g>
+    
+    <!-- Base -->
+    <rect x="-40" y="150" width="80" height="20" rx="10" fill="#b8977a"/>
+    <rect x="-60" y="170" width="120" height="15" rx="7.5" fill="#f8f6f3"/>
+  </g>
+  
+  <!-- Letters KL (Keizersgracht Legal) -->
+  <text x="256" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="600" fill="#f8f6f3">
+    KL
+  </text>
+</svg>
